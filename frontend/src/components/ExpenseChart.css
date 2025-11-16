@@ -1,0 +1,33 @@
+.expense-chart {
+  background: white;
+  border-radius: 0.75rem;
+  padding: 1.5rem;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+  margin-bottom: 2rem;
+}
+
+.expense-chart h3 {
+  margin: 0 0 1.5rem 0;
+  color: #1f2937;
+  font-size: 1.125rem;
+}
+
+.no-data {
+  background: white;
+  border-radius: 0.75rem;
+  padding: 2rem;
+  text-align: center;
+  color: #9ca3af;
+  font-size: 1rem;
+}
+
+@media (max-width: 768px) {
+  .expense-chart {
+    padding: 1rem;
+  }
+
+  .expense-chart h3 {
+    font-size: 1rem;
+    margin-bottom: 1rem;
+  }
+}
